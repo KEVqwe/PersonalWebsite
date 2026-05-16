@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+*.log
+videos_log.txt
+.vscode/
+.idea/
+.claude/
+
+# 原始素材：只忽略根目录下这几个文件夹，thumbs/large/videos_web 内的同名子目录不受影响
+/游戏成就/
+/独立游戏/
+/美术/
+/音乐/
+/头像.png

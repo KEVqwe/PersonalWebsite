@@ -1,0 +1,13 @@
+{
+  "name": "kev-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KEV欧阳 个人作品集",
+  "scripts": {
+    "thumbs": "node scripts/build-thumbs.js",
+    "videos": "node scripts/build-videos.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
